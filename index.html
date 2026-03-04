@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Global Education Access Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=IBM+Plex+Sans:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Live Global Snapshot</p>
+          <h1>Education Access Dashboard</h1>
+        </div>
+        <div class="meta">
+          <span id="lastUpdated"></span>
+        </div>
+      </header>
+
+      <section class="kpi-grid" id="kpiGrid"></section>
+
+      <section class="sheet-area">
+        <nav class="tabs" role="tablist" aria-label="Dashboard Sheets" id="tabList"></nav>
+
+        <div id="sheetContent" class="sheet-content"></div>
+      </section>
+    </main>
+
+    <template id="sheetTemplate">
+      <section class="sheet" role="tabpanel"></section>
+    </template>
+
+    <script src="script.js"></script>
+  </body>
+</html>
